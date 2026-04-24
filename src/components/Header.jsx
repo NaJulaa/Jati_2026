@@ -8,16 +8,18 @@ export default function Header() {
                     <img src="NomeJATI.svg" alt="logoHeader" className="w-20 drop-shadow-[0_0_20px_rgba(255,255,255,0.25)]" />
                 </span>
             </div>
-            
+
             <div className="hidden md:flex gap-8 text-[#ffffff] font-bold">
                 <a href="#home" className="hover:text-black transition-colors">Início</a>
-                <a href="#pilares" className="hover:text-black transition-colors">Programação</a>
-                <a href="#sejaministrante" className="hover:text-black transition-colors">Ministrante</a>
-            </div>
+                <a href="#sobre" className="hover:text-black transition-colors">Sobre</a>
+                <a href="#palestrantes" className="hover:text-black transition-colors">Palestrante</a>
+                <a href="#programacao" className="hover:text-black transition-colors">Programação</a>
+                <a href="#parceiros" className="hover:text-black transition-colors">Parceiros</a>
+                <a href="#localedata" className="hover:text-black transition-colors">Local & Data</a>
+                <a href="#organizacao" className="hover:text-black transition-colors">Organização</a>
 
-            <a href="https://wa.me/5587996453212" className="bg-[#2C41A3] text-white px-6 py-2 rounded-full hover:bg-[#325FC3] transition-colors font-semibold">
-                Contato
-            </a>
+
+            </div>
         </nav>
     );
 }

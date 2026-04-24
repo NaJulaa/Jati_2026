@@ -34,13 +34,18 @@ const JatiLandingPage = () => {
             >
               <div className="z-20 drop-shadow-[0_0_100px_rgba(255,255,255,0.50)] ">
                 <img src="NomeJATI.svg" alt="NomeJati" className="w-32 z-20" />
-                <p className="text-5xl font-bold text-[#32DB78] mb-8 max-w-lg font-sans">
+                <p className="text-5xl font-bold text-[#32DB78] max-w-lg font-sans">
                   Inovação Tecnológica e Segurança da Informação na Sociedade Digital
                 </p>
+                <p className="mb-8 font-bold text-[#325FC3] text-xl">25-29 Maio</p>
 
                 <div className="flex gap-4">
                   <button className="cursor-pointer bg-[#32DB78] text-[#1B254B] font-bold px-9 py-5 rounded-lg hover:shadow-lg hover:shadow-[#32DB78]/30 transition-all">
-                    Inscrição Participante
+                    Inscrição Whatsapp
+                    <a href="https://wa.me/5587996453212"></a>
+                  </button>
+                  <button className="cursor-pointer bg-[#32DB78] text-[#1B254B] font-bold px-9 py-5 rounded-lg hover:shadow-lg hover:shadow-[#32DB78]/30 transition-all">
+                    Inscrição Even
                   </button>
                   <a href="#pilares" className="cursor-pointer border-2 border-[#325FC3] text-[#325FC3] font-bold px-8 py-4 rounded-lg hover:bg-[#325FC3] hover:text-white transition-all flex items-center justify-center">
                     Saiba Mais
@@ -57,37 +62,56 @@ const JatiLandingPage = () => {
             >
               <div className="w-80 h-80 md:w-[420px] md:h-[420px] bg-gradient-to-tr from-[#325FC3] to-[#4ECCEA] rounded-[40px] rotate-12 absolute opacity-20 animate-pulse" />
               <div className="w-80 h-80 md:w-[420px] md:h-[420px] shadow-cyan-300 bg-white shadow-2xl rounded-[40px] z-10 flex items-center justify-center overflow-hidden relative">
-                <img src="/Vídeo_de_Anime_Minimalista_Branco.gif" alt="JATI Logo Animado" className="w-full h-full object-cover" />
+                <img src="/Vídeo_de_Anime_Minimalista_Branco.gif" alt="JATI Logo Animado" className="w-full h-full object-cover" />{/**/}
               </div>
             </motion.div>
           </div>
         </section>
 
-        <section id="sejaministrante" className="min-h-[50vh] py-32 bg-[#1B254B]/50 flex items-center justify-center border-t border-[#2C41A3]/30">
+        <section id="sobre" className="min-h-[50vh] py-32 bg-linear-b from-gray-700 to-[#0e1533] flex items-center justify-center border-t border-[#2C41A3]/30">
           <div className="text-center items-center flex flex-col ">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ministrantes</h2>
-            <div className="w-20 h-1.5 bg-[#4ECCEA] rounded-full mb-6 shadow-[0_0_15px_rgba(78,204,234,0.4)]"></div>
-            <p className="text-gray-400 font-sans">Inscreva-se Para ser um Ministrante!!</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Sobre o Evento</h2>
+            <div className="w-20 h-1.5 bg-[#4ECCEA] rounded-full mb-6 shadow-[0_0_15px_rgba(78,204,234,0.4)] "></div>
 
-            <div className="grid grid-cols-2">
-
-              <button href="" className="bg-[#32DB78] text-[#1B254B] cursor-pointer font-bold mt-30 px-9 py-5 rounded-lg hover:shadow-lg hover:shadow-[#32DB78]/30 transition-all">
-                Se Inscrever
-              </button>
-              <div className="">
-                <img
-                  src="IMG_1020.GIF"
-                  alt="Logo Parceiro"
-                  className="h-40 object-contain p-8 flex flex-wrap gap-8"
-                />
+            <div className="grid grid-cols-5 max-5xl gap-10">
+              <div className="col-span-3 max-w-3xl">
+                <p className="text-gray-400 font-sans text-2xl text-justify"> A Jornada de Atualização em Tecnologia da Informação (JATI) 2026 é um evento promovido pelo curso de Bacharelado em Sistemas da Informação da Unidade Acadêmica de Serra Talhada da Universidade Federal Rural de Pernambuco e tem como objetivo oferecer aos alunos do Curso de Sistemas de Informação e a comunidade uma oportunidade para se atualizarem em temas diversos na área de tecnologia e inovação com pesquisadores e profissionais com experiência comprovada na área. O evento será constituído de palestras, minicursos e oficinas e será um espaço para atividades de aprofundamentos de conteúdos e a integralização entre alunos, professores e profissionais da área de informática possibilitando o acesso à tecnologia em evolução.</p>
               </div>
-
+              <div className="col-span-2">
+                <img src="imgsobre.jpeg" alt="imgsobre" className="w-130 rounded-2xl" />
+              </div>
             </div>
           </div>
 
         </section>
 
-        <section id="pilares" className="min-h-[60vh] py-32 flex items-center justify-center border-t border-[#1B254B]">
+        <section id="palestrantes" className="min-h-[50vh] py-32 bg-[#1B254B]/50 flex items-center justify-center border-t border-[#2C41A3]/30">
+          <div className="text-center items-center flex flex-col ">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Palestrantes</h2>
+            <div className="w-20 h-1.5 bg-[#4ECCEA] rounded-full mb-6 shadow-[0_0_15px_rgba(78,204,234,0.4)]"></div>
+
+
+            <div className="grid grid-cols-2 space-between gap-20">
+              <div>
+                <div className="border-3 border-[#32DB78] rounded-full">
+                  <img src="Robsu.jpeg" alt="palestrante1" className="w-60 rounded-full overflow-hidden " />
+                </div>
+                <h1 className="text-lg">Palestrante 1</h1>
+                <p className=" text-gray-400"> de onde ele é blablabla</p>
+              </div>
+              <div>
+                <div className="border-3 border-[#32DB78] rounded-full">
+                  <img src="Tayane.png" alt="palestrante2" className="w-60 rounded-full overflow-hidden " />
+                </div>
+                <h1 className="text-lg">Palestrante 2</h1>
+                <p className=" text-gray-400"> de onde ele é blablabla</p>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <section id="programacao" className="min-h-[60vh] py-32 flex items-center justify-center border-t border-[#1B254B]">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none opacity-20">
             <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#325FC3] rounded-full blur-[120px]"></div>
             <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-[#4ECCEA] rounded-full blur-[100px]"></div>
@@ -110,8 +134,11 @@ const JatiLandingPage = () => {
                   <div className="w-14 h-14 rounded-xl mb-6 flex items-center justify-center bg-[#10B981]/20 group-hover:bg-white/20 transition-colors border border-[#10B981]/50 group-hover:border-white/50">
                     <Calendar className="w-7 h-7 text-[#10B981] group-hover:text-white transition-colors" />
                   </div>
-                  <h3 className="text-2xl font-bold mb-3 text-white">DIA 1</h3>
-                  <p className="text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500">Frontend moderno com React e a agilidade do Tailwind CSS.</p>
+                  <h3 className="text-2xl font-bold mb-3 text-white">DIA 1 - 25/05</h3>
+                  <p> Noite - Palestras</p>
+                  <p className="mb-2 mt-2 text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500">• Segurança de dados: Aspectos Jurídicos.</p>
+
+                  <p className="text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500"> • Para que (e para quem) inovar?</p>
                 </div>
               </motion.div>
 
@@ -122,8 +149,11 @@ const JatiLandingPage = () => {
                   <div className="w-14 h-14 rounded-xl mb-6 flex items-center justify-center bg-[#2C41A3]/30 group-hover:bg-white/20 transition-colors border border-[#2C41A3]/50 group-hover:border-white/50">
                     <Calendar className="w-7 h-7 text-[#5C7CFA] group-hover:text-white transition-colors" />
                   </div>
-                  <h3 className="text-2xl font-bold mb-3 text-white">DIA 2</h3>
-                  <p className="text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500">Modelos eficientes e tomada de decisão orientada a dados.</p>
+                  <h3 className="text-2xl font-bold mb-3 text-white">DIA 2 - 26/05</h3>
+                  <p>Tarde - Oficinas</p>
+                  <p className="mb-2 mt-2 text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500"> • Oficina de Pitch para Novas Startups</p>
+                  <p className="mb-2 text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500"> • Desenvolvimento de Soft Skills para Profissionais de TI </p>
+                  <p className="text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500"> • Protótipos Inteligentes: Inteligência Artificial no Arduino Uno </p>
                 </div>
               </motion.div>
 
@@ -134,8 +164,11 @@ const JatiLandingPage = () => {
                   <div className="w-14 h-14 rounded-xl mb-6 flex items-center justify-center bg-[#005C68]/70 group-hover:bg-white/20 transition-colors border border-[#4ECCEA]/50 group-hover:border-white/50">
                     <Calendar className="w-7 h-7 text-[#4ECCEA] group-hover:text-white transition-colors" />
                   </div>
-                  <h3 className="text-2xl font-bold mb-3 text-white">DIA 3</h3>
-                  <p className="text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500">Arquitetura robusta para suportar o crescimento do seu negócio.</p>
+                  <h3 className="text-2xl font-bold mb-3 text-white">DIA 2 - 26/05</h3>
+                   <p>Noite - Oficinas</p>
+                  <p className="mb-2 mt-2 text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500"> • APIs de Alta Performance: Construindo Microsserviços com Padrões de Mercado</p>
+                  <p className="mb-2 text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500"> • Desenvolvimento de Soft Skills para Profissionais de TI </p>
+                  <p className="text-sm font-sans text-gray-300 group-hover:text-white/95 transition-colors duration-500"> • Protótipos Inteligentes: Inteligência Artificial no Arduino Uno </p>
                 </div>
               </motion.div>
 
@@ -252,7 +285,7 @@ const JatiLandingPage = () => {
         <section id="patrocinadores" className="min-h-[70vh] py-32 bg-[#1B254B]/50 flex items-center justify-center border-t border-[#2C41A3]/30">
           <div className="container mx-auto px-4 text-center">
             <div className="items-center flex flex-col mb-8">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">Nossos Parceiros</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">Parceiros & Patrocinadores</h2>
               <div className="w-20 h-1.5 bg-[#4ECCEA] rounded-full mb-6 shadow-[0_0_15px_rgba(78,204,234,0.4)]"></div>
             </div>
             <div className="relative mx-auto max-w-4xl">
@@ -269,7 +302,7 @@ const JatiLandingPage = () => {
 
         </section>
 
-        <section id="local-data" className="relative min-h-[60vh] py-32 flex items-center justify-center border-t border-[#1B254B] overflow-hidden">
+        <section id="localedata" className="relative min-h-[60vh] py-32 flex items-center justify-center border-t border-[#1B254B] overflow-hidden">
 
 
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#4ECCEA]/5 rounded-full blur-[100px] pointer-events-none"></div>
@@ -313,7 +346,7 @@ const JatiLandingPage = () => {
           </div>
         </section>
 
-        <section id="organização" className="min-h-[70vh] py-32 bg-[#1B254B]/50 flex items-center justify-center border-t border-[#2C41A3]/30">
+        <section id="organizacao" className="min-h-[70vh] py-32 bg-[#1B254B]/50 flex items-center justify-center border-t border-[#2C41A3]/30">
           <div className="container mx-auto px-4 flex flex-col items-center">
 
             <div className="text-center flex flex-col items-center mb-16">

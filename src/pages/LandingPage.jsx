@@ -154,18 +154,18 @@ const JatiLandingPage = () => {
                   <img src="palestrantes/Robsu.jpeg" alt="palestrante1" className="w-65 rounded-full overflow-hidden border-[#32DB78] border-4" />
                 </div>
                 <h1 className="mt-3 text-lg">Prof. Dr. Robson Medeiros</h1>
-                <p className=" text-gray-400">Presidente do Instituto IPÊ/UFRPE</p>
+                <p className=" text-[13px] text-gray-400">Presidente do Instituto IPÊ/UFRPE</p>
                 <p className=" text-gray-400">• Para que (e para quem) inovar?</p>
               </div>
               <div>
+
                 <div className="flex items-center justify-center">
-                  <img src="jatinho_acenando.gif" alt="palestrante2" className="w-50 rounded-full overflow-hidden border-[#32DB78] border-4" />
+                  <img src="palestrantes/Tayane.png" alt="palestrante2" className="w-65 rounded-full overflow-hidden border-[#32DB78] border-4" />
                 </div>
                 <h1 className="mt-3 text-lg">Palestrante 2</h1>
-                <p className=" text-gray-400">Comissão de Direito Digital,
-                  Tecnologia, Inovação e Startups
-                </p>
+                <p className=" pl-10 w-60 text-[13px] text-gray-400">Comissão de Direito Digital, Tecnologia, Inovação e Startups</p>
                 <p className=" text-gray-400">• Segurança de dados: Aspectos Jurídicos</p>
+                
               </div>
             </div>
           </div>
@@ -326,25 +326,28 @@ const JatiLandingPage = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">Parceiros e Patrocinadores</h2>
               <div className="w-20 h-1.5 bg-[#4ECCEA] rounded-full mb-6 shadow-[0_0_15px_rgba(78,204,234,0.4)]"></div>
             </div>
-            <div className="relative mx-auto max-w-4xl">
+            <div className="relative mx-auto max-w-5xl">
               <div className="relative bg-white rounded-t-xl border-[8px] border-gray-300 shadow-2xl aspect-video overflow-hidden flex items-center justify-center">
 
-                <div className="flex items-center justify-center grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="flex items-center justify-center grid grid-cols-1 md:grid-cols-3 gap-8 ">
                   
-                  <div className=" w-50 rounded">
-                    <img src="Parceiros/leia-nitido.png" alt="leia" />
+                  <div className=" w-50 ">
+                    <img src="Parceiros/leia.png" alt="leia" />
                   </div>
-                  <div className=" w-40 rounded">
-                    <img src="Parceiros/teabot-nitido.png" alt="teabot" />
+                  <div className=" w-50 ml-5">
+                    <img src="Parceiros/teabot.png" alt="teabot" />
                   </div>
-                  <div className=" w-60 rounded">
-                    <img src="Parceiros/oab_comissao.png" alt="oab" />
+                  <div className=" w-62 ">
+                    <img src="Parceiros/oab.png" alt="oab" />
                   </div>
-                  <div className=" w-50 rounded">
-                    <img src="Parceiros/t2-nitido.png" alt="t2" />
+                  <div className=" w-50 ">
+                    <img src="Parceiros/t2.png" alt="t2" />
                   </div>
-                  <div className=" w-50 rounded">
+                  <div className=" w-50 ml-5 ">
                     <img src="Parceiros/ipe.png" alt="ipe" />
+                  </div>
+                  <div className=" w-50 ml-3">
+                    <img src="da-si.png" alt="ipe" />
                   </div>
                   
                 </div>

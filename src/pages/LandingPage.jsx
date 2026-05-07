@@ -148,22 +148,23 @@ const JatiLandingPage = () => {
             <div className="w-20 h-1.5 bg-[#4ECCEA] rounded-full mb-6 shadow-[0_0_15px_rgba(78,204,234,0.4)]"></div>
 
 
-            <div className="grid grid-cols-2 space-between gap-22">
-              <div>
-                <div className="flex items-center justify-center">
+            <div className="grid grid-cols-2 space-between gap-5 ">
+              <div claassName="translate-y-2">
+                <div className="flex items-center justify-center  ">
                   <img src="palestrantes/Robsu.jpeg" alt="palestrante1" className="w-65 rounded-full overflow-hidden border-[#32DB78] border-4" />
                 </div>
-                <h1 className="mt-3 text-lg">Prof. Dr. Robson Medeiros</h1>
-                <p className=" text-[13px] text-gray-400">Presidente do Instituto IPÊ/UFRPE</p>
+                <h1 className="mt-4 text-lg">Prof. Dr. Robson Medeiros</h1>
+                <p className=" text-[14px] text-gray-400 mt-1 mb-1">Presidente do Instituto IPÊ/UFRPE</p>
                 <p className=" text-gray-400">• Para que (e para quem) inovar?</p>
               </div>
-              <div>
+              <div >
 
-                <div className="flex items-center justify-center">
-                  <img src="palestrantes/Tayane.png" alt="palestrante2" className="w-65 rounded-full overflow-hidden border-[#32DB78] border-4" />
+                <div className="flex items-center justify-center ">
+                  <img src="palestrantes/Tayane.png" alt="palestrante2" className="w-60 rounded-full overflow-hidden border-[#32DB78] border-4" />
+                  <img src="palestrantes/debora.png" alt="palestrante2" className="w-48 rounded-full overflow-hidden border-[#32DB78] border-4 translate-y-9 ml-2" />
                 </div>
-                <h1 className="mt-3 text-lg">Palestrante 2</h1>
-                <p className=" pl-10 w-60 text-[13px] text-gray-400">Comissão de Direito Digital, Tecnologia, Inovação e Startups</p>
+                <h1 className="mt-4 text-lg">Dr. Tayane da Silva e Helena Guerra</h1>
+                <p className=" pl-16 w-100 text-[13px] text-gray-400  mt-1 mb-1">Comissão de Direito Digital, Tecnologia, Inovação e Startups da OAB Serra Talhada</p>
                 <p className=" text-gray-400">• Segurança de dados: Aspectos Jurídicos</p>
                 
               </div>
@@ -321,34 +322,65 @@ const JatiLandingPage = () => {
         </section>
 
         <section id="parceiros" className="min-h-[70vh] py-25 flex items-center justify-center border-t border-[#2C41A3]/30">
+
           <div className="container mx-auto px-4 text-center">
             <div className="items-center flex flex-col mb-8">
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">Parceiros e Patrocinadores</h2>
               <div className="w-20 h-1.5 bg-[#4ECCEA] rounded-full mb-6 shadow-[0_0_15px_rgba(78,204,234,0.4)]"></div>
             </div>
-            <div className="relative mx-auto max-w-5xl">
+
+            <div className="relative mx-auto max-w-7xl">
               <div className="relative bg-white rounded-t-xl border-[8px] border-gray-300 shadow-2xl aspect-video overflow-hidden flex items-center justify-center">
 
-                <div className="flex items-center justify-center grid grid-cols-1 md:grid-cols-3 gap-8 ">
+                <div className="flex items-center justify-center grid grid-cols-1 md:grid-cols-4 gap-6 ">
                   
                   <div className=" w-50 ">
                     <img src="Parceiros/leia.png" alt="leia" />
                   </div>
-                  <div className=" w-50 ml-5">
-                    <img src="Parceiros/teabot.png" alt="teabot" />
-                  </div>
+                  <a href="https://www.instagram.com/meuteabot/" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-50 ml-5">
+                      <img src="Parceiros/teabot.png" alt="teabot" />
+                    </div>
+                  </a>
                   <div className=" w-62 ">
                     <img src="Parceiros/oab.png" alt="oab" />
                   </div>
-                  <div className=" w-50 ">
-                    <img src="Parceiros/t2.png" alt="t2" />
-                  </div>
-                  <div className=" w-50 ml-5 ">
-                    <img src="Parceiros/ipe.png" alt="ipe" />
-                  </div>
-                  <div className=" w-50 ml-3">
-                    <img src="da-si.png" alt="ipe" />
-                  </div>
+                  <a href="https://t2solucoes.com" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-50 ">
+                      <img src="Parceiros/t2.png" alt="t2" />
+                    </div>
+                  </a>
+                  <a href="https://www.instagram.com/ipeufrpe" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-50  ">
+                      <img src="Parceiros/ipe.png" alt="ipe" />
+                    </div>
+                  </a>
+                  <a href="https://www.instagram.com/cafeouroverdeoficial" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-45 ml-6">
+                      <img src="Parceiros/ouroverde.png" alt="ouro_verde" />
+                    </div>
+                  </a>
+                  <a href="https://www.instagram.com/a.renovart" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-45 ml-6">
+                      <img src="Parceiros/renovart.png" alt="renovart" />
+                    </div>
+                  </a>
+                  <a href="https://www.instagram.com/francysmaya_" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-45 ml-3">
+                      <img src="Parceiros/radio_branco.png" alt="radio" />
+                    </div>
+                  </a>
+                  <a href="https://www.instagram.com/da_si_uast" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-50 ml-3">
+                      <img src="da-si.png" alt="tambau" />
+                    </div>
+                  </a>
+                  <a href="https://www.instagram.com/da_si_uast" target="_blank" rel="noopener noreferrer">
+                    <div className=" w-50 ml-3">
+                      <img src="da-si.png" alt="tambau" />
+                    </div>
+                  </a>
+
                   
                 </div>
                 

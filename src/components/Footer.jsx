@@ -15,19 +15,21 @@ export default function Footer() {
         </div>
 
         {/* Coluna 2: Realização */}
-        <div className="flex flex-col gap-1 pl-8">
+        <div className="flex flex-col gap-1 pr-6">
           <h4 className="text-lg font-sm text-white">Realização</h4>
-          <p className="text-sm">Diretório Acadêmico</p>
-          <p className="text-sm">UFRPE - UAST</p>
-          <p className="text-sm">Serra Talhada, PE</p>
+          <p className="text-sm">Diretório Acadêmico, UFRPE - UAST Serra Talhada, PE</p>
         </div>
 
         {/* Coluna 3: Contato */}
         <div className="flex flex-col gap-1">
           <h4 className="text-lg  text-white">Contato</h4>
-          <p className="text-sm">Email: da.si.uast@ufrpe.br</p>
-          <p className="text-sm">Telefone: (87) 9 9645-3212</p>
-          <p className="text-sm">Instagram: @da_si_uast</p>
+          <a href="mailto:da.si.uast@ufrpe.br" className="text-sm hover:text-white transition-colors">
+            Email: da.si.uast@ufrpe.br
+          </a>
+          <a href="tel:+5587996453212" className="text-sm hover:text-white transition-colors">Telefone: (87) 9 9645-3212</a>
+          <a href="https://www.instagram.com/da_si_uast" className="text-sm hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
+            Instagram: @da_si_uast
+          </a>
         </div>
 
         {/* Coluna 4: Logo*/}
@@ -41,8 +43,8 @@ export default function Footer() {
       <div className="max-w-8x1 mx-40 px-8 border-t border-slate-700 pt-2 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
         <p>&copy; 2026 Todos os direitos reservados.</p>
         <div className="flex gap-4">
-          <a href="#" className="hover:text-white transition-colors">Termos de Uso</a>
-          <a href="#" className="hover:text-white transition-colors">Política de Privacidade</a>
+          <p>Termos de Uso</p>
+          <p>Política de Privacidade</p>
         </div>
       </div>
     </footer>

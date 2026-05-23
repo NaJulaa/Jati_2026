@@ -1,13 +1,12 @@
-// src/components/Footer.jsx
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-900 text-slate-500 pt-2 pb-2 ">
+    <footer className="bg-slate-900 text-slate-500  items-center ">
       {/* Container principal usando Grid para dividir em colunas */}
-      <div className="max-w-7xl mx-40 px-10 pl-20 grid md:grid-cols-4 gap-1 mb-4 text-center md:text-left">
+      <div className="max-w-8xl px-45 ml-7 grid grid-cols-4 pt-2 mb-2 ">
         
         {/* Coluna 1: Sobre */}
-        <div className="flex flex-col gap-1 pr-6">
+        <div className="flex flex-col ">
           <p className="text-2xl text-white">JATI</p>
           <p className="text-sm leading-relaxed">
             Jornada de Atualização da Tecnologia e Informação. 
@@ -15,13 +14,13 @@ export default function Footer() {
         </div>
 
         {/* Coluna 2: Realização */}
-        <div className="flex flex-col gap-1 pr-6">
+        <div className="flex flex-col ">
           <h4 className="text-lg font-sm text-white">Realização</h4>
           <p className="text-sm">Diretório Acadêmico, UFRPE - UAST Serra Talhada, PE</p>
         </div>
 
         {/* Coluna 3: Contato */}
-        <div className="flex flex-col gap-1">
+        <div className="flex flex-col ml-10">
           <h4 className="text-lg  text-white">Contato</h4>
           <a href="mailto:da.si.uast@ufrpe.br" className="text-sm hover:text-white transition-colors">
             Email: da.si.uast@ufrpe.br
@@ -33,9 +32,9 @@ export default function Footer() {
         </div>
 
         {/* Coluna 4: Logo*/}
-        <div className=" grid md:grid-cols-2 gap-1">
-          <img src="bsi.png" className="w-27 rounded-10 overflow-hidden" />
-          <img src="ufrpe_uast.png" className="w-27 rounded-10 overflow-hidden" />
+        <div className=" flex items-center">
+          <img src="bsi.png" className="w-25 rounded-10 overflow-hidden" />
+          <img src="ufrpe_uast.png" className="w-25 rounded-10 overflow-hidden" />
         </div>
       </div>
 

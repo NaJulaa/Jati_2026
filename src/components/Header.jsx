@@ -1,7 +1,7 @@
 // components/Header.jsx
 export default function Header() {
     return (
-        <nav className="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-10 py-4 bg-linear-to-b from-[#008cff] to-[#1B254B]/25 backdrop-blur-md shadow-sm">
+        <nav className="fixed top-0 left-0 w-full z-40 flex justify-between items-center px-10 py-4 bg-linear-to-b from-[#008cff] to-[#1B254B]/25 backdrop-blur-md shadow-sm">
             <div className="flex items-center gap-2">
                 <img src="/Logo.svg" alt="logoJati" className="h-10 md:h-10" />
                 <span className="text-2xl font-bold tracking-tighter text-[#4ECCEA] font-['Gros Ventre']">

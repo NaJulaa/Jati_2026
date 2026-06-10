@@ -12,12 +12,12 @@ export default function Parceiros() {
             <div className="relative mx-auto max-w-4xl">
                 <div className=" bg-white rounded-t-xl border-7 border-gray-300 shadow-2xl aspect-video overflow-hidden flex items-center justify-center ">
 
-                    <div className=" items-center justify-center grid grid-cols md:grid-cols-5 gap-x-10 gap-y-8 ">
+                    <div className=" items-center justify-center grid grid-cols md:grid-cols-5 gap-x-12 gap-y-9 ">
 
                         {parceiros.map((parceiros) => (
                             <a href={parceiros.link} target="_blank" rel="noopener noreferrer" key={parceiros.nome}>
                                 <div>
-                                    <img src={parceiros.imagem} alt={parceiros.nome} className=" w-30 "/>
+                                    <img src={parceiros.imagem} alt={parceiros.nome} className=" w-27 "/>
                                 </div>
                             </a>
                         ))}
